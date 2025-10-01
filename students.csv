@@ -1,0 +1,8 @@
+Id,Name,Class_id.Marks,Gender,Age,Result_status
+101,Rudra,2,80,M,18,Passed
+102,Sourabh,1,85,M,16,Passed
+103,Jyoti,3,15,F,20,Failed
+104,Rajneesh,2,80,M,12,Passed
+105,Raghav,1,90,M,13,Passed
+107,Shruti,2,77,M,17,Passed
+108,Fake,3,10,M,0,Failed
