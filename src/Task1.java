@@ -79,7 +79,7 @@ class Consumer implements Runnable{
         }
     }
 }
-public class Assign2 {
+public class Task1 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         System.out.println("Enter Buffer Size greater than 10 for Producer : ");
